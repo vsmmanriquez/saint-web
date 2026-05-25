@@ -176,7 +176,7 @@ export default function Home() {
       {/* Characters Banner */}
       <div className={styles.charsBanner}>
         <Image
-          src="/images/ChatGPT Image May 23, 2026, 06_16_34 AM.png"
+          src="/images/characters-banner.png"
           alt="Clases de Dofus"
           width={1920}
           height={420}
@@ -292,7 +292,7 @@ export default function Home() {
           </div>
           <div className={styles.registerArt}>
             <Image
-              src="/images/ChatGPT Image May 23, 2026, 06_16_44 AM.png"
+              src="/images/register-art.png"
               alt="Personaje"
               fill
               sizes="260px"
